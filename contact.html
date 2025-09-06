@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Maktab TV — Aloqa</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <header class="navbar">
+      <div class="container nav-inner">
+        <div class="logo">
+          <a href="index.html">MAKTAB <span>TV</span></a>
+        </div>
+        <nav class="main-nav">
+          <a href="index.html">Bosh sahifa</a>
+          <a href="videos.html">Videolar</a>
+          <a href="news.html">Yangiliklar</a>
+          <a href="library.html">Kutubxona</a>
+          <a href="contact.html" class="active">Aloqa</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- MAIN -->
+    <main class="container" style="padding: 40px 0">
+      <h1>📞 Aloqa</h1>
+      <p class="muted">
+        Saytda muammo bo‘lsa yoki yangilik qo‘shmoqchi bo‘lsangiz, quyidagi
+        aloqa ma’lumotlari orqali bog‘lanishingiz mumkin.
+      </p>
+
+      <section class="contact" style="margin-top: 30px">
+        <!-- Chap: ma’lumot -->
+        <div class="contact-info">
+          <h3>Bog‘lanish ma’lumotlari</h3>
+          <p><strong>Asoschi:</strong> Karimboyev Nurmuhammad</p>
+          <p><strong>Telefon:</strong> +998-91-985-0709</p>
+          <p>
+            <strong>Email:</strong>
+            <a href="mailto:karimboyev707@gmail.com">karimboyev707@gmail.com</a>
+          </p>
+          <p>
+            <strong>Maktab:</strong> Xorazm viloyati, Yangibozor tumani, 15-son
+            umumiy o‘rta ta’lim maktabi
+          </p>
+        </div>
+
+        <!-- O‘ng: aloqa formasi -->
+        <div class="contact-form">
+          <h3>Xabar yuborish</h3>
+          <form id="contactForm">
+            <input type="text" id="cName" placeholder="Ismingiz" required />
+            <input
+              type="email"
+              id="cEmail"
+              placeholder="Email manzilingiz"
+              required
+            />
+            <textarea
+              id="cMessage"
+              placeholder="Xabaringiz"
+              rows="4"
+              required
+            ></textarea>
+            <button type="submit" class="btn primary">Yuborish</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container">
+        <p>© <span id="year"></span> — Maktab TV. Aloqa bo‘limi.</p>
+      </div>
+    </footer>
+
+    <!-- JS -->
+    <script src="app.js"></script>
+  </body>
+</html>
